@@ -6,7 +6,6 @@ let mainEl = document.querySelector(`main`);
 mainEl.style.backgroundColor = `var(--main-bg)`;
 // Set the content of mainEl to <h1>DOM Manipulation</h1>. There are a variety of ways to do this; pick whichever one that you think works best in this situation.
 mainEl.innerHTML = `<h1>DOM Manipulation</h1>`;
-// let 
 // Add a class of flex-ctr to mainEl.
 // // Hint: Use the Element.classList API.
 mainEl.classList.add('flex-ctr');
@@ -33,7 +32,7 @@ const menuLinks = [
 // Iterate over the entire menuLinks array and for each "link" object:
 for (let i = 0; i < menuLinks.length; i++) {
 // Create an <a> element.
-const navBar = document.createElement("nav");
+const navBar = document.createElement("a");
 // On the new element, add an href attribute with its value set to the href property of the "link" object.
 navBar.setAttribute("href", menuLinks[i].href);
 // Set the new element's content to the value of the text property of the "link" object.
